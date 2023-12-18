@@ -1,4 +1,4 @@
-# Diario del Equipo: decide-single-juanymedio-fork-1
+# decide-single-juanymedio-fork-1
 
 * Curso Escolar: 2023/2024
 * Asignatura: Evolución y Gestión de la Configuración
