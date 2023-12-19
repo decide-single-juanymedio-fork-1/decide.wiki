@@ -156,8 +156,7 @@ En conclusión, nuestro entorno de desarrollo fue una combinación cuidadosament
 
 ### 4. Ejercicio de propuesta de cambio
 
-
-La visión global del proceso de desarrollo del proyecto se basa en la implementación de cambios mediante un flujo estructurado y organizado. El punto de partida es la propuesta de cambio, en este caso, el acceso por certificación digital. Para llevar a cabo este cambio, se sigue un conjunto de pasos definidos:
+El punto de partida es la propuesta de cambio, en este caso, el acceso por certificación digital. Para llevar a cabo este cambio, se sigue un conjunto de pasos definidos:
 
 Creación de la Issue:
 
