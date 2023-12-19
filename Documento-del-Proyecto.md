@@ -11,10 +11,10 @@ decide-single-juanymedio-fork-1
 | --- | --- |
 | Barea Jiménez, Antonio | 0 |
 | Granados López, Manuel Jesús | - |
-| Labrador Ledezma, Orlando José |
-| Martín Sotelo , Guillermo | HH |
-| Suarez García, Antonio José | HH |
-| Vázquez Rodríguez, Fausto | HH |
+| Labrador Ledezma, Orlando José | - |
+| Martín Sotelo , Guillermo | - |
+| Suarez García, Antonio José | - |
+| Vázquez Rodríguez, Fausto | - |
 
 
 
