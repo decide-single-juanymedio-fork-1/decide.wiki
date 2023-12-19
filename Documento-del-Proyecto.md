@@ -11,12 +11,12 @@ decide-single-juanymedio-fork-1
 
 | Miembro del Equipo | Implicación |
 | --- | --- |
-| Barea Jiménez, Antonio | 0 |
-| Granados López, Manuel Jesús | - |
-| Labrador Ledezma, Orlando José | - |
-| Martín Sotelo , Guillermo | - |
-| Suarez García, Antonio José | - |
-| Vázquez Rodríguez, Fausto | - |
+| Barea Jiménez, Antonio | 100 |
+| Granados López, Manuel Jesús | 0 |
+| Labrador Ledezma, Orlando José | 100 |
+| Martín Sotelo , Guillermo | 100 |
+| Suarez García, Antonio José | 100 |
+| Vázquez Rodríguez, Fausto | 100 |
 
 ### Enlaces de interés
 
