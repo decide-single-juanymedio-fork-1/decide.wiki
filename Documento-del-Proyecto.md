@@ -8,7 +8,6 @@ decide-single-juanymedio-fork-1
 * Grupo/s: 2 y 3
 
 ### Implicación de los miembros del equipo
-=====================================
 
 | Miembro del Equipo | Implicación |
 | --- | --- |
@@ -20,7 +19,6 @@ decide-single-juanymedio-fork-1
 | Vázquez Rodríguez, Fausto | 10 |
 
 ### Enlaces de interés
-=====================================
 
 * Curso Escolar: 2023/2024
 
