@@ -11,7 +11,7 @@ decide-single-juanymedio-fork-1
 
 | Miembro del Equipo | Implicación |
 | --- | --- |
-| Barea Jiménez, Antonio | 12 |
+| Barea Jiménez, Antonio | 10 |
 | Granados López, Manuel Jesús | 0 |
 | Labrador Ledezma, Orlando José | 10 |
 | Martín Sotelo , Guillermo | 10 |
@@ -32,7 +32,7 @@ decide-single-juanymedio-fork-1
 
 | Miembro del Equipo | Horas | Commits | LoC | Test | Issues | Incremento |
 | --- | --- | --- | --- | --- | --- | --- |
-| Barea Jiménez, Antonio | 83.5 | 27 | 537 | 10 | 10 | Traducciones, lenguaje ofensivo, exportar/importar censo y despligue con docker |
+| Barea Jiménez, Antonio | 83.5 | 27 | 537 | 10 | 12 | Traducciones, lenguaje ofensivo, exportar/importar censo y despligue con docker |
 | Granados López, Manuel Jesús | - | - | - | - | - | Abandonó el proyecto |
 | Labrador Ledezma, Orlando José | HH | XX | YY | ZZ | II | Descripción breve |
 | Martín Sotelo , Guillermo | HH | XX | YY | ZZ | II | Descripción breve |
