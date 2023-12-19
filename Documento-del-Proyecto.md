@@ -130,7 +130,18 @@ Como se puede observar con las funcionalidades implementadas, se le ha dado un e
 
 ### 2. Visión global del proceso de desarrollo
 
+La visión global del proceso de desarrollo del proyecto se adhiere a la metodología Gitflow, una estructura que facilita la implementación de cambios de manera organizada y estructurada.
 
+Iniciamos con una rama principal llamada "main". Esta rama albergará las versiones en producción del software. Solo recibirá contenido proveniente de la rama "develop", que es la rama de desarrollo.
+
+Para cada nueva funcionalidad (Feature) o corrección (Fix), creamos una rama con un nombre descriptivo. Los compañeros con la tarea asignada trabajarán en esta rama hasta alcanzar el objetivo previsto.
+
+Una vez completada la tarea en la rama, se solicita una pull request en GitHub. La funcionalidad o corrección se somete a la evaluación de Codacy para garantizar la calidad del código. Obteniendo la aprobación de Codacy, indicado con un "tick" verde, conseguimos implementar integración continua. Tras esto, un compañero realiza una revisión para asegurarse de que la funcionalidad cumple con los objetivos.
+
+Después de la aprobación, la funcionalidad se mergea a la rama "develop". Todos los miembros deben realizar pull a esta rama para evitar conflictos con los incrementos de otros compañeros. Si hubiese conflicto entre el código en proceso de desarrollo y el código ya mergeado, la responsabilidad de arreglar el problema recae en la persona que esté realizando el código aún no mergeado.
+
+Con todos los incrementos y correcciones funcionando en "develop", se prepara la release en la rama "main". Esta release representa la versión final del producto y se etiqueta, por ejemplo, como la versión 1.0.0.Cualquier actualización menor en la rama "main" resultará en un incremento en el último número de la versión.
+Este proceso sigue la lógica de Gitflow, asegurando una gestión eficiente de versiones, control de calidad y colaboración entre los miembros del equipo durante el desarrollo del proyecto software.
 
 ### 3. Entorno de desarrollo
 
