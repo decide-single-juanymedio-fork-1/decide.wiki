@@ -34,11 +34,11 @@ decide-single-juanymedio-fork-1
 | --- | --- | --- | --- | --- | --- | --- |
 | Barea Jiménez, Antonio | 83 | 27 | 537 | 10 | 12 | Traducciones, lenguaje ofensivo, exportar/importar censo y despligue con docker |
 | Granados López, Manuel Jesús | - | - | - | - | - | Abandonó el proyecto |
-| Labrador Ledezma, Orlando José | HH | 28| 236 | ZZ | II | Descripción breve |
-| Martín Sotelo , Guillermo | 64 | 16 | 383 | 8 | 8 | Doble confirmación para voto. Creación registro de usuario. Despliegue en vagrant |
-| Suarez García, Antonio José | 69 | 30 | 759 | 10 | 11 | Páginas de login y principal. Formulario de modificación del usuario y login de admin y login por email |
+| Labrador Ledezma, Orlando José | 65| 28| 236 | 8 | 8 | Grafica de resultados, estadistica en tiempo real, accion reset, notificar por email, test selendium |
+| Martín Sotelo , Guillermo | 68 | 16 | 383 | 8 | 8 | Doble confirmación para voto. Creación registro de usuario. Despliegue en vagrant |
+| Suárez García, Antonio José | 69 | 30 | 759 | 10 | 11 | Páginas de login y principal. Formulario de modificación del usuario y login de admin y login por email |
 | Vázquez Rodríguez, Fausto | 74 | 19 | 621 | 6 | 7 | Clases de recuento: Apportionment destinado al reparto de escaños y Preferences a la ordenación |
-| **TOTAL** | **tHH** | **tXX** | **tYY** | **tZZ** | **tII** | **Todos los anteriores** |
+| **TOTAL** | **433** | **120** | **2536** | **42** | **46** | **Todos los anteriores** |
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
 
