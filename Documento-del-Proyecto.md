@@ -2,6 +2,11 @@
 
 decide-single-juanymedio-fork-1
 =====================================
+
+* Curso Escolar: 2023/2024
+* Asignatura: Evolución y Gestión de la Configuración
+* Grupo/s: 2 y 3
+
 | Miembro del Equipo | Horas | Commits | LoC | Test | Issues | Incremento |
 | --- | --- | --- | --- | --- | --- | --- |
 | Barea Jiménez, Antonio | 83.5 |  | YY | ZZ | 10 | Traducciones, lenguaje ofensivo, exportar/importar censo y despligue con docker |
