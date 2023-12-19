@@ -1,4 +1,5 @@
 Welcome to the decide wiki!
 
-[[Diario de Equipo]] /n
+[[Diario de Equipo]]
+
 [[Documento del Proyecto]]
