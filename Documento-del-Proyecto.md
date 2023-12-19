@@ -181,6 +181,7 @@ Los commits siguen la estructura de conventional commits, incluyendo avances com
 Solicitud de Pull Request:
 
 Después de completar el código necesario, se solicita la pull request desde GitHub.
+
 Revisión y Aprobación:
 
 Otra persona del equipo, preferiblemente disponible, revisa y prueba la rama solicitada.
