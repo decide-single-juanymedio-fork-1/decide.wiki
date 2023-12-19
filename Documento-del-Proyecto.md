@@ -124,15 +124,15 @@ Como se puede observar con las funcionalidades implementadas, se le ha dado un e
 
 
 
-### 2. Descripción del sistema
+### 1. Descripción del sistema
 
 
 
-### 3. Visión global del proceso de desarrollo
+### 2. Visión global del proceso de desarrollo
 
 
 
-### 4. Entorno de desarrollo
+### 3. Entorno de desarrollo
 
 El entorno de desarrollo que elegimos para la ejecución de nuestro proyecto fue una parte esencial de nuestro proceso de trabajo colaborativo y despliegue eficiente. La selección de Ubuntu 23.04 como sistema operativo común para todos los miembros del equipo proporcionó una base uniforme, asegurando coherencia en el desarrollo y ejecución del proyecto.
 
@@ -154,7 +154,7 @@ Nuestro flujo de trabajo se mantuvo alineado con la configuración existente en 
 
 En conclusión, nuestro entorno de desarrollo fue una combinación cuidadosamente seleccionada de herramientas y tecnologías que facilitaron la colaboración efectiva, un desarrollo eficiente y un despliegue confiable de nuestra aplicación Decide. Esta infraestructura permitió una integración armoniosa de tecnologías clave, asegurando la coherencia y la calidad del proyecto.
 
-### 5. Ejercicio de propuesta de cambio
+### 4. Ejercicio de propuesta de cambio
 
 Propondremos para el cambio el acceso por certificación digital.
 
@@ -172,7 +172,7 @@ Otro miembro del equipo, normalmente aquel que esté disponible lo antes posible
 
 La issue abierta será cerrada tanto en el apartado "issues" del repositorio como en el tablero kanbam del apartado "projects" del repositorio.
 
-### 6. Conclusiones y trabajo futuro
+### 5. Conclusiones y trabajo futuro
 
 Durante el trascurso de este proyecto hemos atravesado distintas dificultades, la más notoria fue la transformación de proyecto part a proyecto single. Este cambio conllevo una pequeña reestructuración del trabajo pendiente por realizar.
 
