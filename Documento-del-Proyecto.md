@@ -11,7 +11,7 @@ decide-single-juanymedio-fork-1
 
 | Miembro del Equipo | Implicación |
 | --- | --- |
-| Barea Jiménez, Antonio | 10 |
+| Barea Jiménez, Antonio | 12 |
 | Granados López, Manuel Jesús | 0 |
 | Labrador Ledezma, Orlando José | 10 |
 | Martín Sotelo , Guillermo | 10 |
