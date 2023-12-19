@@ -53,10 +53,9 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 
 El proyecto empezó a ser de tipo part gestionando la coordinación con otros dos equipos más de trabajo. Pero conforme fue avanzando el desarrollo se vio la imposibilidad de llevarlo a cabo, y se optó por pasar a un single. Esto ha provocado que no haya que hacer integración con otros equipos.
 
-Apartados
+Resumen ejecutivo
 =====================================
 
-### 1. Resumen ejecutivo
 Nuestra labor en un principio consistía en desarrollar funcionalidades a los módulos `booth` y `store` al empezar siendo un Proyecto ‘Part’, pero con la decisión unánime de los integrantes de nuestro equipo de cambiar a ser un proyecto ‘Single’, hemos tocado múltiples módulos ya que no se tomó en cuenta el enfocarnos en alguno en específico, sino que se desarrollaron funcionalidades en base a los intereses que presentara cada miembro del equipo, asegurándose de que no se realizaran desarrollos en el mismo modulo al mismo tiempo o por lo menos avisar con antelación que se empezaría a trabajar en dicho modulo.
 
 A continuación, se da un resumen de la implementación realizada utilizando los ‘issues’ creados en el repositorio del proyecto en GitHub para trabajar en ellos:
