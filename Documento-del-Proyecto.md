@@ -26,6 +26,7 @@ decide-single-juanymedio-fork-1
 * Despliegue en Local: http://localhost:8081
 * Despliegue en Docker: http://localhost:8000
 * Despliegue en Vagrant: http://localhost:8080
+* Pruebas de Carga (Locust): http://localhost:8089
 
 ### Indicadores del proyecto
 
