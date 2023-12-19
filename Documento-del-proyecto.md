@@ -1,14 +1,15 @@
 [![Build Status](https://travis-ci.com/wadobo/decide.svg?branch=master)](https://travis-ci.com/wadobo/decide) [![Codacy Badge](https://app.codacy.com/project/badge/Grade/6a6e89e141b14761a19288a6b28db474)](https://www.codacy.com/gh/decide-update-4-1/decide-update-4.1/dashboard?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=decide-update-4-1/decide-update-4.1&amp;utm_campaign=Badge_Grade) [![Codacy Badge](https://app.codacy.com/project/badge/Coverage/6a6e89e141b14761a19288a6b28db474)](https://www.codacy.com/gh/decide-update-4-1/decide-update-4.1/dashboard?utm_source=github.com&utm_medium=referral&utm_content=decide-update-4-1/decide-update-4.1&utm_campaign=Badge_Coverage)
 
-Single Juanymedio 1
+https://github.com/decide-single-juanymedio-fork-1
 =====================================
 | Miembro del Equipo | Horas | Commits | LoC | Test | Issues | Incremento |
 | --- | --- | --- | --- | --- | --- | --- |
 | Barea Jiménez, Antonio | HH | XX | YY | ZZ | II | Descripción breve |
-| Suarez Garcia, Antonio José | HH | XX | YY | ZZ | II | Descripción breve |
-| Vazquez Rodriguez, Fausto | HH | XX | YY | ZZ | II | Descripción breve |
-| Guillermo  | HH | XX | YY | ZZ | II | Descripción breve |
+| Granados López, Manuel Jesús | - | - | - | - | - | Abandonó el proyecto |
 | Labrador Ledezma, Orlando José | HH | XX | YY | ZZ | II | Descripción breve |
+| Martín Sotelo , Guillermo | HH | XX | YY | ZZ | II | Descripción breve |
+| Suarez García, Antonio José | HH | XX | YY | ZZ | II | Descripción breve |
+| Vázquez Rodríguez, Fausto | HH | XX | YY | ZZ | II | Descripción breve |
 | **TOTAL** | **tHH** | **tXX** | **tYY** | **tZZ** | **tII** | **Descripción breve** |
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
