@@ -140,7 +140,7 @@ Una vez completada la tarea en la rama, se solicita una pull request en GitHub. 
 
 Después de la aprobación, la funcionalidad se mergea a la rama "develop". Todos los miembros deben realizar pull a esta rama para evitar conflictos con los incrementos de otros compañeros. Si hubiese conflicto entre el código en proceso de desarrollo y el código ya mergeado, la responsabilidad de arreglar el problema recae en la persona que esté realizando el código aún no mergeado.
 
-Con todos los incrementos y correcciones funcionando en "develop", se prepara la release en la rama "main". Esta release representa la versión final del producto y se etiqueta, por ejemplo, como la versión 1.0.0.Cualquier actualización menor en la rama "main" resultará en un incremento en el último número de la versión.
+Con todos los incrementos y correcciones funcionando en "develop", se prepara la release en la rama "main". Esta release representa la versión final del producto y se etiqueta, por ejemplo, como la versión 1.0.0. Cualquier actualización menor en la rama "main" resultará en un incremento en el último número de la versión.
 Este proceso sigue la lógica de Gitflow, asegurando una gestión eficiente de versiones, control de calidad y colaboración entre los miembros del equipo durante el desarrollo del proyecto software.
 
 ### 3. Entorno de desarrollo
