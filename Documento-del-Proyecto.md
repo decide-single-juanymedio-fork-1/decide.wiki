@@ -32,7 +32,7 @@ decide-single-juanymedio-fork-1
 
 | Miembro del Equipo | Horas | Commits | LoC | Test | Issues | Incremento |
 | --- | --- | --- | --- | --- | --- | --- |
-| Barea Jiménez, Antonio | 83.5 |  | YY | ZZ | 10 | Traducciones, lenguaje ofensivo, exportar/importar censo y despligue con docker |
+| Barea Jiménez, Antonio | 83.5 | 27 | 537 | ZZ | 10 | Traducciones, lenguaje ofensivo, exportar/importar censo y despligue con docker |
 | Granados López, Manuel Jesús | - | - | - | - | - | Abandonó el proyecto |
 | Labrador Ledezma, Orlando José | HH | XX | YY | ZZ | II | Descripción breve |
 | Martín Sotelo , Guillermo | HH | XX | YY | ZZ | II | Descripción breve |
