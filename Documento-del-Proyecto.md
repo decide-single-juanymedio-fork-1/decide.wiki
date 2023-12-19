@@ -156,21 +156,44 @@ En conclusión, nuestro entorno de desarrollo fue una combinación cuidadosament
 
 ### 4. Ejercicio de propuesta de cambio
 
-Propondremos para el cambio el acceso por certificación digital.
 
-Será necesario crear una issue en nuestro repositorio de github. Esta issue puede emplear uno de los dos templates que hemos incorporado al repositorio, en este caso usaremos el de Feat. Nombraremos la issue como "Feat - Acceso certificado". Otorgaremos una prioridad que variará entre "Critical", "High", "Medium" y "Low", así como una breve descripción. Como complemento se le añadirán las distintas labels disponibles y se le asignará la issue a un miembro del equipo y a una rama.
+La visión global del proceso de desarrollo del proyecto se basa en la implementación de cambios mediante un flujo estructurado y organizado. El punto de partida es la propuesta de cambio, en este caso, el acceso por certificación digital. Para llevar a cabo este cambio, se sigue un conjunto de pasos definidos:
 
-La rama creada será nombrada como la issue pero se eliminiarán los espacios innecesarios y los que no puedan ser eliminados se reemplazarán por "_" quedando la rama como "Feat-Acceso_Certificado".
+Creación de la Issue:
 
-El miembro que llevará a cabo la tarea se traerá esta rama a su máquina y trabajará en ella. 
+Se crea una issue en el repositorio de GitHub, utilizando uno de los dos templates disponibles. En este caso, se elige el template de "Feat" y se nombra la issue como "Feat - Acceso certificado".
+Se asigna una prioridad (Critical, High, Medium, Low) y se proporciona una breve descripción del cambio.
 
-Los commits seguirán la estructura de conventional commits, y estos deberán contener avances completos, ya sea el código del incremento, sus tests correspondientes o ambos.
+Configuración de la Issue:
 
-Tras realizar todo el código necesario y hacer su debido commit, el miembro con el issue asignado pedirá la pull request desde github. La rama será comparada (y en un futuro mergeada) a la rama "develop", siendo esta la rama que recibe todos los incrementos testeados y aceptados.
+Se añaden distintas labels disponibles para categorizar la issue.
+Se asigna la issue a un miembro del equipo.
 
-Otro miembro del equipo, normalmente aquel que esté disponible lo antes posible, bajará a su equipo la rama que solicitó el pull request y comprobará el correcto funcionamiento del código. Tras un resultado positivo, aprobará la pull request y esta rama será mergeada con la rama develop.
+Creación de la Rama:
 
-La issue abierta será cerrada tanto en el apartado "issues" del repositorio como en el tablero kanbam del apartado "projects" del repositorio.
+Se crea una rama en el repositorio, nombrada de acuerdo con la issue pero con espacios eliminados y reemplazados por "_". En este caso, la rama se llamará "Feat-Acceso_Certificado".
+
+Desarrollo en la Rama:
+
+El miembro asignado a la tarea trae la rama a su máquina y trabaja en ella.
+Los commits siguen la estructura de conventional commits, incluyendo avances completos, ya sea código, pruebas o ambos.
+
+Solicitud de Pull Request:
+
+Después de completar el código necesario, se solicita la pull request desde GitHub.
+Revisión y Aprobación:
+
+Otra persona del equipo, preferiblemente disponible, revisa y prueba la rama solicitada.
+Si la revisión es exitosa, se aprueba la pull request.
+
+Merge con la Rama "develop":
+
+La rama solicitada se compara y, eventualmente, se mergea con la rama "develop". Esta es la rama principal que recibe todos los incrementos testeados y aceptados.
+
+Cierre de la Issue:
+
+La issue abierta se cierra tanto en la sección "issues" del repositorio como en el tablero Kanban del apartado "projects" del repositorio.
+Este proceso asegura un desarrollo estructurado, colaborativo y controlado, con revisiones y pruebas antes de la integración de los cambios en la rama principal del proyecto.
 
 ### 5. Conclusiones y trabajo futuro
 
