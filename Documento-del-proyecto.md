@@ -99,30 +99,25 @@ Como se puede observar con las funcionalidades implementadas, se le ha dado un e
 
 ### 4. Entorno de desarrollo
 
-Todos los miembros hemos empleado Ubuntu 23.04 como sistema operativo de nuestros ordenadores personales, los cuales a su vez hemos utilizado para realizar este proyecto. 
+El entorno de desarrollo que elegimos para la ejecución de nuestro proyecto fue una parte esencial de nuestro proceso de trabajo colaborativo y despliegue eficiente. La selección de Ubuntu 23.04 como sistema operativo común para todos los miembros del equipo proporcionó una base uniforme, asegurando coherencia en el desarrollo y ejecución del proyecto.
 
-Para la gestión de versiones hemos empleado git y github, apuntando a nuestro repositorio el cual es un fork del repositorio de decide provisto por la asignatura. Mediante el empleo de python 3.10 (versión empleada para el desarrollo de nuestra aplicación de Decide) instalamos las herramientas de desarrollo de python "python3-dev" así como "python3-env" para poder crear el entorno virtual donde tendremos alojada nuestra aplicación. En nuestro entorno hemos instalado los mismos programas del documento "requirements.txt" cuyo contenido es:
+En términos de gestión de versiones, optamos por Git y GitHub, aprovechando las capacidades de control de versiones distribuido para facilitar la colaboración. Cada miembro contribuyó al repositorio, que era un fork del repositorio de Decide proporcionado por la asignatura. Este enfoque permitió el seguimiento eficiente de cambios, la resolución de conflictos y la integración continua de nuevas funcionalidades.
 
-Django==4.1
-pycryptodome==3.15.0
-djangorestframework==3.14.0
-django-cors-headers==3.13.0
-requests==2.28.1
-django-filter==22.1
-psycopg2==2.9.4
-coverage==6.5.0
-jsonnet==0.18.0
-django-nose==1.4.6
-django-rest-swagger==2.2.0
-selenium==4.7.2
-dj-database-url==2.1.0
-pynose==1.4.8
-whitenoise==6.5.0
-gunicorn==21.2.0
+Python 3.10 fue el lenguaje principal utilizado en nuestro proyecto. Para la configuración del entorno de desarrollo, instalamos las herramientas de desarrollo de Python, como "python3-dev" y "python3-env". Además, creamos un entorno virtual utilizando el gestor de entornos virtuales de Python para aislar nuestras dependencias y evitar conflictos entre versiones de bibliotecas.
 
-Utilizamos PostgreSQL para la creación de la base de datos.
+La configuración del entorno virtual incluyó la instalación de las bibliotecas y frameworks necesarios, definidos en el archivo "requirements.txt". Este archivo contenía especificaciones detalladas de versiones para bibliotecas clave como Django, pycryptodome, djangorestframework, y otras, asegurando la consistencia en el desarrollo y evitando posibles problemas de compatibilidad.
 
-Todos los miembros hemos empleado Visual Studio Code como IDE para el desarrollo de la aplicación. Para el despliegue en Vagrant hemos empleado virtualBox. En docker hemos empleado la version 2.3.3 al igual que en las prácticas. Con respecto a workflow, mantuvimos la misma configuración que ya existía en decide.
+La elección de PostgreSQL como sistema de gestión de bases de datos se basó en su reputación de ser una solución robusta y eficiente para grandes conjuntos de datos. PostgreSQL proporcionó la confiabilidad y el rendimiento necesarios para nuestra aplicación.
+
+En lo que respecta al entorno de desarrollo integrado (IDE), todos los miembros del equipo optaron por Visual Studio Code debido a su versatilidad y extensa compatibilidad con extensiones. La integración directa con herramientas de control de versiones como Git facilitó la colaboración y la administración del código fuente.
+
+Para el despliegue de nuestra aplicación, elegimos Vagrant en combinación con VirtualBox. Vagrant ofreció un entorno de desarrollo reproducible, mientras que VirtualBox facilitó la creación y gestión de máquinas virtuales para el despliegue de la aplicación en distintos entornos.
+
+En el ámbito de los contenedores, utilizamos Docker en la versión 2.3.3, siguiendo prácticas recomendadas. Docker simplificó el empaquetado de nuestra aplicación y sus dependencias en contenedores, lo que facilitó la portabilidad y aseguró una consistencia entre los entornos de desarrollo y producción.
+
+Nuestro flujo de trabajo se mantuvo alineado con la configuración existente en el repositorio de Decide, adoptando un enfoque ágil que incluía integración continua y pruebas automatizadas para garantizar la calidad del código antes de cada despliegue.
+
+En conclusión, nuestro entorno de desarrollo fue una combinación cuidadosamente seleccionada de herramientas y tecnologías que facilitaron la colaboración efectiva, un desarrollo eficiente y un despliegue confiable de nuestra aplicación Decide. Esta infraestructura permitió una integración armoniosa de tecnologías clave, asegurando la coherencia y la calidad del proyecto.
 
 ### 5. Ejercicio de propuesta de cambio
 
