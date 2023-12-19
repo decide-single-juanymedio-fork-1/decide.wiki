@@ -37,7 +37,7 @@ decide-single-juanymedio-fork-1
 | Labrador Ledezma, Orlando José | HH | XX | YY | ZZ | II | Descripción breve |
 | Martín Sotelo , Guillermo | HH | XX | YY | ZZ | II | Descripción breve |
 | Suarez García, Antonio José | HH | XX | YY | ZZ | II | Descripción breve |
-| Vázquez Rodríguez, Fausto | HH | XX | YY | ZZ | II | Descripción breve |
+| Vázquez Rodríguez, Fausto | 74 | 19 | 621 | 6 | 7 | Clases de recuento: Apportionment destinado al reparto de escaños y Preferences a la ordenación |
 | **TOTAL** | **tHH** | **tXX** | **tYY** | **tZZ** | **tII** | **Descripción breve** |
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
