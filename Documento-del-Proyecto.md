@@ -8,6 +8,7 @@ decide-single-juanymedio-fork-1
 * Grupo/s: 2 y 3
 
 ### Implicación de los miembros del equipo
+---
 
 | Miembro del Equipo | Implicación |
 | --- | --- |
@@ -19,6 +20,7 @@ decide-single-juanymedio-fork-1
 | Vázquez Rodríguez, Fausto | 10 |
 
 ### Enlaces de interés
+---
 
 * Repositorio de Código: https://github.com/decide-single-juanymedio-fork-1/decide
 * Repositorio de Documentos (Google Drive): https://drive.google.com/drive/folders/19LGNyF4xr5029QE9C7xV_CGXSFVDUFZY?usp=drive_link
@@ -52,7 +54,11 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 
 Texto
 
+Apartados
+=====================================
+
 ### 1. Resumen ejecutivo
+---
 Nuestra labor en un principio consistía en desarrollar funcionalidades a los módulos `booth` y `store` al empezar siendo un Proyecto ‘Part’, pero con la decisión unánime de los integrantes de nuestro equipo de cambiar a ser un proyecto ‘Single’, hemos tocado múltiples módulos ya que no se tomó en cuenta el enfocarnos en alguno en específico, sino que se desarrollaron funcionalidades en base a los intereses que presentara cada miembro del equipo, asegurándose de que no se realizaran desarrollos en el mismo modulo al mismo tiempo o por lo menos avisar con antelación que se empezaría a trabajar en dicho modulo.
 
 A continuación, se da un resumen de la implementación realizada utilizando los ‘issues’ creados en el repositorio del proyecto en GitHub para trabajar en ellos:
