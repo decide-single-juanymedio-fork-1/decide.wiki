@@ -37,8 +37,8 @@ decide-single-juanymedio-fork-1
 | Labrador Ledezma, Orlando José | 65| 28| 236 | 8 | 8 | Grafica de resultados, estadistica en tiempo real, accion reset, notificar por email, test selendium |
 | Martín Sotelo , Guillermo | 68 | 16 | 383 | 8 | 8 | Doble confirmación para voto. Creación registro de usuario. Despliegue en vagrant |
 | Suárez García, Antonio José | 69 | 30 | 759 | 10 | 11 | Páginas de login y principal. Formulario de modificación del usuario y login de admin y login por email |
-| Vázquez Rodríguez, Fausto | 74 | 19 | 621 | 6 | 7 | Clases de recuento: Apportionment destinado al reparto de escaños y Preferences a la ordenación |
-| **TOTAL** | **433** | **120** | **2536** | **42** | **46** | **Todos los anteriores** |
+| Vázquez Rodríguez, Fausto | 72 | 19 | 621 | 6 | 7 | Clases de recuento: Apportionment destinado al reparto de escaños y Preferences a la ordenación. Creación de entorno de github y de codacy |
+| **TOTAL** | **431** | **120** | **2536** | **42** | **46** | **Todos los anteriores** |
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
 
