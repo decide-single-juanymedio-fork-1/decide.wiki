@@ -20,7 +20,12 @@ decide-single-juanymedio-fork-1
 
 ### Enlaces de interés
 
-* Curso Escolar: 2023/2024
+* Repositorio de Código: https://github.com/decide-single-juanymedio-fork-1/decide
+* Repositorio de Documentos (Google Drive): https://drive.google.com/drive/folders/19LGNyF4xr5029QE9C7xV_CGXSFVDUFZY?usp=drive_link
+* Servicio de Comunicación (Servidor de Discord): https://discord.gg/g62rQtZB
+* Despliegue en Local: http://localhost:8081
+* Despliegue en Docker: http://localhost:8000
+* Despliegue en Vagrant: http://localhost:8080
 
 ### Indicadores del proyecto
 
