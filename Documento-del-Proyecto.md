@@ -51,7 +51,7 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 
 ### Integración con otros equipos
 
-Texto
+El proyecto empezó a ser de tipo part gestionando la coordinación con otros dos equipos más de trabajo. Pero conforme fue avanzando el desarrollo se vio la imposibilidad de llevarlo a cabo, y se optó por pasar a un single. Esto ha provocado que no haya que hacer integración con otros equipos.
 
 Apartados
 =====================================
