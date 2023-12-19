@@ -7,6 +7,8 @@ decide-single-juanymedio-fork-1
 * Asignatura: Evolución y Gestión de la Configuración
 * Grupo/s: 2 y 3
 
+### Implicación de los miembros del equipo
+
 | Miembro del Equipo | Implicación |
 | --- | --- |
 | Barea Jiménez, Antonio | 0 |
@@ -16,7 +18,11 @@ decide-single-juanymedio-fork-1
 | Suarez García, Antonio José | - |
 | Vázquez Rodríguez, Fausto | - |
 
+### Enlaces de interés
 
+* Curso Escolar: 2023/2024
+
+### Indicadores del proyecto
 
 | Miembro del Equipo | Horas | Commits | LoC | Test | Issues | Incremento |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -36,6 +42,10 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 - **Test:** Solo contar los tests realizados por el equipo nuevos
 - **Issues:** Solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo
 - **Incremento:**  Principal incremento funcional del que se ha hecho cargo el miembro del proyecto
+
+### Integración con otros equipos
+
+Texto
 
 ### 1. Resumen ejecutivo
 Nuestra labor en un principio consistía en desarrollar funcionalidades a los módulos `booth` y `store` al empezar siendo un Proyecto ‘Part’, pero con la decisión unánime de los integrantes de nuestro equipo de cambiar a ser un proyecto ‘Single’, hemos tocado múltiples módulos ya que no se tomó en cuenta el enfocarnos en alguno en específico, sino que se desarrollaron funcionalidades en base a los intereses que presentara cada miembro del equipo, asegurándose de que no se realizaran desarrollos en el mismo modulo al mismo tiempo o por lo menos avisar con antelación que se empezaría a trabajar en dicho modulo.
