@@ -35,7 +35,7 @@ decide-single-juanymedio-fork-1
 | Barea Jiménez, Antonio | 83 | 27 | 537 | 10 | 12 | Traducciones, lenguaje ofensivo, exportar/importar censo y despligue con docker |
 | Granados López, Manuel Jesús | - | - | - | - | - | Abandonó el proyecto |
 | Labrador Ledezma, Orlando José | HH | XX | YY | ZZ | II | Descripción breve |
-| Martín Sotelo , Guillermo | HH | XX | YY | ZZ | II | Descripción breve |
+| Martín Sotelo , Guillermo | 64 | 16 | 383 | 8 | 8 | Doble confirmación para voto. Creación registro de usuario. Despliegue en vagrant |
 | Suarez García, Antonio José | 69 | 30 | 759 | 10 | 11 | Páginas de login y principal. Formulario de modificación del usuario y login de admin y login por email |
 | Vázquez Rodríguez, Fausto | 74 | 19 | 621 | 6 | 7 | Clases de recuento: Apportionment destinado al reparto de escaños y Preferences a la ordenación |
 | **TOTAL** | **tHH** | **tXX** | **tYY** | **tZZ** | **tII** | **Descripción breve** |
