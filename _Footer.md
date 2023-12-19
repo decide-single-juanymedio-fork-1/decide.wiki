@@ -1,1 +1,0 @@
-![Decide!](https://github.com/suarez0552/suarez0552/blob/main/footer-decide.png)
