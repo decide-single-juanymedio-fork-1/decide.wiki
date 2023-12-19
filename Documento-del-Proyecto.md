@@ -126,16 +126,43 @@ Como se puede observar con las funcionalidades implementadas, se le ha dado un e
 
 ### 1. Descripción del sistema
 
-*Texto extraído del repositorio inicial de Decide*
-Plataforma voto electrónico educativa
-El objetivo de este proyecto es implementar una plataforma de voto electrónico seguro, que cumpla una serie de garantías básicas, como la anonimicidad y el secreto del voto.
 
-Se trata de un proyecto educativo, pensado para el estudio de sistemas de votación, por lo que prima la simplicidad por encima de la eficiencia cuando sea posible. Por lo tanto se asumen algunas carencias para permitir que sea entendible y extensible.
+
+Plataforma voto electrónico educativa con voto electrónico seguro, cumpliendo una serie de garantías básicas, como la anonimicidad y el secreto del voto.
+
+*Texto extraído del repositorio inicial de Decide*
 
 Subsistemas, apps y proyecto base
-El proyecto se divide en [subsistemas](https://github.com/decide-single-juanymedio-fork-1/decide/blob/main/doc/subsistemas.md), los cuales estarán desacoplados entre ellos. Para conseguir esto, los subsistemas se conectarán entre si mediante API y necesitamos un proyecto base donde configurar las ruts de estas API.
+El proyecto se divide en [subsistemas](https://github.com/decide-single-juanymedio-fork-1/decide/blob/main/doc/subsistemas.md), los cuales estarán desacoplados entre ellos. Para conseguir esto, los subsistemas se conectarán entre si mediante API y necesitamos un proyecto base donde configurar las rutas de estas API.
 
 Este proyecto Django estará dividido en apps (subsistemas y proyecto base), donde cualquier app podrá ser reemplazada individualmente.
+
+*Fin del texto extraído del repositorio inicial de Decide*
+
+El sistema desarrollado, basado en el proyecto Decide, se ha enriquecido con mejoras específicas introducidas por nuestro equipo. Estas mejoras se centran en áreas clave para mejorar la funcionalidad y la experiencia general del usuario.
+
+Se han realizado mejoras en la gestión de idiomas mediante la incorporación de funcionalidades de traducción y la implementación de medidas para abordar el lenguaje ofensivo, asegurando así un entorno más inclusivo y respetuoso.
+
+Asimismo, se ha trabajado en la exportación e importación del censo, proporcionando mayor flexibilidad y facilitando la gestión eficiente de los votantes autorizados.
+
+En cuanto al despliegue, se ha optimizado mediante la implementación de Docker, lo que facilita la instalación y ejecución del sistema en diferentes entornos de manera más eficiente y escalable.
+
+Se ha agregado una capa adicional de seguridad con la introducción de la doble confirmación para el voto, asegurando una mayor verificación antes de registrar el voto del usuario.
+
+La creación de registros de usuario se ha mejorado para proporcionar una experiencia de registro más intuitiva y eficaz.
+
+El despliegue en Vagrant ha sido implementado para facilitar la instalación y configuración del sistema en entornos de desarrollo y prueba, mejorando la accesibilidad y la eficiencia del proceso.
+
+Se han desarrollado páginas específicas de login y principal para mejorar la navegación y la usabilidad general del sistema.
+Un formulario de modificación del usuario se ha introducido para permitir a los usuarios actualizar sus detalles de manera sencilla y efectiva.
+
+Se ha implementado un login específico para el administrador y otro basado en el correo electrónico, ofreciendo opciones de acceso más variadas y seguras.
+
+En el ámbito del recuento, se han añadido clases específicas como Apportionment, destinado al reparto de escaños, y Preferences, enfocado en la ordenación de opciones. Estas adiciones enriquecen las capacidades del sistema en la gestión de resultados electorales.
+
+Finalmente, se ha trabajado en la visualización de información en tiempo real y la presentación de gráficas en el visualizador, mejorando la capacidad del sistema para proporcionar una representación gráfica clara y actualizada de los resultados de la votación.
+
+Estas mejoras funcionales han aportado significativamente a la eficiencia, seguridad y experiencia general del usuario en el sistema desarrollado.
 
 ### 2. Visión global del proceso de desarrollo
 
